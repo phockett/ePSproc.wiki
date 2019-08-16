@@ -2,9 +2,11 @@ ePSproc wiki
 
 News:
 **August 2019**
+
 Python development now well in progress, see the [dev branch](https://github.com/phockett/ePSproc/tree/dev) for details.
 
 **August 2016**
+
 * ePSproc at v1.0.0.
 * Software paper now available:
 *ePSproc: Post-processing suite for ePolyScat electron-molecule scattering calculations*
