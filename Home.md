@@ -1,9 +1,17 @@
 ePSproc wiki
 
 News:
+
 **August 2019**
 
 Python development now well in progress, see the ~~[dev branch](https://github.com/phockett/ePSproc/tree/dev)~~ [main branch](https://github.com/phockett/ePSproc) for details.
+
+30th August 2019, v1.1.0
+
+* Basic python functionality implemented.
+* Packaged & uploaded to Pypi.
+* Docs now on Read the Docs: https://epsproc.readthedocs.io
+
 
 **August 2016**
 
