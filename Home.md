@@ -3,7 +3,7 @@ ePSproc wiki
 News:
 **August 2019**
 
-Python development now well in progress, see the [dev branch](https://github.com/phockett/ePSproc/tree/dev) for details.
+Python development now well in progress, see the ~~[dev branch](https://github.com/phockett/ePSproc/tree/dev)~~ [main branch](https://github.com/phockett/ePSproc) for details.
 
 **August 2016**
 
